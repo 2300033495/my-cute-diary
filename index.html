@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Secret Diary 💖</title>
+
+    <!-- 💖 Better cursive font -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage" class="center-box">
+    <h1>🌸 My Secret Diary 🌸</h1>
+    <h2>🔒 Enter Your Password 💖</h2>
+
+    <input type="password" id="password">
+    <br><br>
+
+    <button onclick="checkPassword()">✨ Enter Diary ✨</button>
+</div>
+
+<!-- MAIN -->
+<div id="mainPage" style="display:none; text-align:center;">
+
+<header>
+    <h1>💖 My Cute Diary 💖</h1>
+</header>
+
+<section class="journal-entry">
+    <h2 id="month"></h2>
+
+    <input type="text" id="titleInput" placeholder="💌 Title"><br><br>
+
+    <h3 id="pageNumber">📄 Page 1</h3>
+
+    <textarea id="entryText" placeholder="✨ Write here..."></textarea>
+
+    <br>
+
+    <button onclick="prevPage()">⬅️</button>
+    <button onclick="nextPage()">➡️</button>
+    <button onclick="addPage()">➕</button>
+
+    <br><br>
+
+    <button onclick="saveEntry()">💾 Save</button>
+</section>
+
+<!-- 🌸 CHANGED NAME -->
+<section class="entries">
+    <h2>📜 My Scripts 📜</h2>
+    <div id="entriesContainer"></div>
+
+    <!-- POPUP -->
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span onclick="closePopup()">❌</span>
+            <h3 id="popupTitle"></h3>
+            <p id="popupText"></p>
+            <small id="popupTime"></small>
+
+            <br><br>
+            <button onclick="prevPopupPage()">⬅️</button>
+            <button onclick="nextPopupPage()">➡️</button>
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</div>
+
+</body>
+</html>
